@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Turn Now? Take a Chance. — TikTok</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M34.4 7.2C33.1 5.7 32.3 3.7 32.3 1.6H26.1V32.1C25.8 33.9 24.2 35.3 22.3 35.3C20.2 35.3 18.5 33.6 18.5 31.5C18.5 29.4 20.2 27.7 22.3 27.7C22.7 27.7 23.1 27.8 23.5 27.9V21.6C23.1 21.5 22.7 21.5 22.3 21.5C16.8 21.5 12.3 26 12.3 31.5C12.3 37 16.8 41.5 22.3 41.5C27.8 41.5 32.3 37 32.3 31.5V16.6C34.6 18.3 37.4 19.2 40.3 19.2V13C37.5 13 35.2 11.3 34.4 7.2Z" fill="white"/>
+      <path d="M34.4 7.2C33.1 5.7 32.3 3.7 32.3 1.6H26.1V32.1C25.8 33.9 24.2 35.3 22.3 35.3C20.2 35.3 18.5 33.6 18.5 31.5C18.5 29.4 20.2 27.7 22.3 27.7C22.7 27.7 23.1 27.8 23.5 27.9V21.6C23.1 21.5 22.7 21.5 22.3 21.5C16.8 21.5 12.3 26 12.3 31.5C12.3 37 16.8 41.5 22.3 41.5C27.8 41.5 32.3 37 32.3 31.5V16.6C34.6 18.3 37.4 19.2 40.3 19.2V13C37.5 13 35.2 11.3 34.4 7.2Z" fill="#69C9D0" opacity="0.5" transform="translate(2,2)"/>
+      <path d="M34.4 7.2C33.1 5.7 32.3 3.7 32.3 1.6H26.1V32.1C25.8 33.9 24.2 35.3 22.3 35.3C20.2 35.3 18.5 33.6 18.5 31.5C18.5 29.4 20.2 27.7 22.3 27.7C22.7 27.7 23.1 27.8 23.5 27.9V21.6C23.1 21.5 22.7 21.5 22.3 21.5C16.8 21.5 12.3 26 12.3 31.5C12.3 37 16.8 41.5 22.3 41.5C27.8 41.5 32.3 37 32.3 31.5V16.6C34.6 18.3 37.4 19.2 40.3 19.2V13C37.5 13 35.2 11.3 34.4 7.2Z" fill="#EE1D52" opacity="0.5" transform="translate(-2,-2)"/>
+    </svg>
+    <span>TikTok</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#manifesto">Manifesto</a></li>
+    <li><a href="#pillars">The Pillars</a></li>
+    <li><a href="#identity">Your Identity</a></li>
+    <li><a href="#cta" class="nav-cta">Take a Chance</a></li>
+  </ul>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-glow-a"></div>
+  <div class="hero-glow-b"></div>
+
+  <div class="hero-inner">
+
+    <!-- LEFT: campaign text -->
+    <div class="hero-text reveal">
+      <p class="hero-tag">TikTok Indonesia &middot; Gen Z Campaign 2025</p>
+      <h1 class="hero-title">
+        Your Turn<br>
+        <span class="red">Now?</span><br>
+        Take a<br>
+        <span class="teal">Chance.</span>
+      </h1>
+      <p class="hero-sub">
+        Creation is no longer just content. It is who you are.
+        TikTok is not an entertainment platform&nbsp;&mdash; it is your creative identity made visible.
+        Indonesia, the world is watching.
+      </p>
+      <div class="hero-actions">
+        <a href="#cta" class="btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Start Creating
+        </a>
+        <a href="#manifesto" class="btn-ghost">Read the Manifesto &rarr;</a>
+      </div>
+    </div>
+
+    <!-- RIGHT: creator image -->
+    <div class="hero-image-col reveal reveal-delay-1">
+      <!-- Let's put a high quality placeholder from unsplash if base64 is too massive, but the user included a base64 string -->
+      <img
+        src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+        alt="Creator"
+        class="hero-creator-img"
+      >
+      <!-- We replaced the user's base64 image (which was truncated) with a placeholder. WAIT!
+           The prompt gave me a truncated base64 image: "src="data:image/jpeg;base64,...<truncated 167705 bytes>" -- I must replace it with a full base64 or an actual image url to make it work! I'll use an Unsplash image of a creator / TikTok style to ensure the design runs smoothly as the user's message got truncated string. -->
+    </div>
+
+  </div>
+  
+  <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ─── MARQUEE ─── -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>TAKE A CHANCE</span><span class="dot">&bull;</span>
+    <span>BE SEEN</span><span class="dot">&bull;</span>
+    <span>DISCOVER YOUR CREATIVE IDENTITY</span><span class="dot">&bull;</span>
+    <span>THE WORLD IS WATCHING</span><span class="dot">&bull;</span>
+    <span>TAKE A CHANCE</span><span class="dot">&bull;</span>
+    <span>BE SEEN</span><span class="dot">&bull;</span>
+    <span>DISCOVER YOUR CREATIVE IDENTITY</span><span class="dot">&bull;</span>
+    <span>THE WORLD IS WATCHING</span><span class="dot">&bull;</span>
+    <!-- Duplicate for seamless scroll -->
+    <span>TAKE A CHANCE</span><span class="dot">&bull;</span>
+    <span>BE SEEN</span><span class="dot">&bull;</span>
+    <span>DISCOVER YOUR CREATIVE IDENTITY</span><span class="dot">&bull;</span>
+    <span>THE WORLD IS WATCHING</span><span class="dot">&bull;</span>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<section id="manifesto" class="manifesto">
+    <div class="manifesto-inner">
+        <div class="manifesto-content reveal">
+            <h2 class="section-label">Manifesto</h2>
+            <h3 class="manifesto-headline">
+                The world doesn't need <em>more content</em>. It needs <em class="red">you</em>.
+            </h3>
+        </div>
+        <div class="manifesto-body reveal reveal-delay-1">
+            <p>
+                <strong>We are tired of the perfect.</strong> We are bored of the polished. The algorithm is waiting for something raw. It’s waiting for the unfiltered chaos of genuine creation.
+            </p>
+            <p>
+                Your identity is not a brand. It is an evolving, living experiment. This is your stage. Stop scrolling and start speaking. Take a chance on your weirdness. 
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+    <div class="stats-inner">
+        <div class="stat-item reveal">
+            <div class="stat-number">2.5<span class="accent">B</span></div>
+            <div class="stat-desc">Views driven by Gen Z creators in Indonesia this year alone.</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+            <div class="stat-number">40<span class="accent">%</span></div>
+            <div class="stat-desc">Increase in engagement for unpolished, behind-the-scenes content.</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+            <div class="stat-number">1<span class="accent"> chance</span></div>
+            <div class="stat-desc">To make an impact and shift culture globally.</div>
+        </div>
+    </div>
+</section>
+
+<!-- PILLARS -->
+<section id="pillars" class="pillars">
+    <div class="pillars-inner">
+        <div class="pillars-header reveal">
+            <h3 class="pillars-title">Built on the foundation of expression</h3>
+            <p class="pillars-desc">Our core principles empower creators to break boundaries and redefine entertainment.</p>
+        </div>
+        <div class="pillars-grid">
+            <div class="pillar-card reveal">
+                <div class="pillar-number">01</div>
+                <h4 class="pillar-name">Authenticity</h4>
+                <p class="pillar-text">Show up exactly as you are. The most powerful stories are the ones only you can tell.</p>
+            </div>
+            <div class="pillar-card reveal reveal-delay-1">
+                <div class="pillar-number">02</div>
+                <h4 class="pillar-name">Courage</h4>
+                <p class="pillar-text">Hit publish even when your hands are shaking. Growth happens outside your comfort zone.</p>
+            </div>
+            <div class="pillar-card reveal reveal-delay-2">
+                <div class="pillar-number">03</div>
+                <h4 class="pillar-name">Community</h4>
+                <p class="pillar-text">Build alongside others. Collaboration over competition. We rise together.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- IDENTITY -->
+<section id="identity" class="identity">
+    <div class="identity-inner">
+        <div class="identity-visual reveal">
+            <div class="shape-container">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape-text"><span>WHO<br>ARE<br>YOU?</span></div>
+            </div>
+        </div>
+        <div class="identity-content reveal reveal-delay-1">
+            <h2 class="section-label">Your Identity</h2>
+            <h3 class="identity-title">Discover the <span class="highlight">unseen facets</span> of your creative self.</h3>
+            <p class="identity-body">
+                <strong>It's not about finding yourself, it's about creating yourself.</strong> Every transition, every filter, every soundbite adds a brushstroke to the masterpiece that is your digital identity.
+            </p>
+            <blockquote class="identity-quote">
+                "I started making videos as a joke. I ended up discovering my voice."
+            </blockquote>
+        </div>
+    </div>
+</section>
+
+<!-- CHALLENGE -->
+<section class="challenge">
+    <div class="challenge-inner">
+        <div class="challenge-content reveal">
+            <h2 class="section-label" style="color:var(--black);">The Challenge</h2>
+            <h3 class="challenge-title">Are you ready to stop watching and start playing?</h3>
+        </div>
+        <ul class="challenge-list reveal reveal-delay-1">
+            <li><strong>Post daily</strong> for 7 days. No overthinking. No deleting.</li>
+            <li><strong>Embrace the flaws.</strong> Leave the stutters and bloopers in.</li>
+            <li><strong>Engage boldly.</strong> Stitch, duet, and converse with creators outside your bubble.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- CTA -->
+<section id="cta" class="cta-section">
+    <div class="cta-inner reveal">
+        <span class="cta-eyebrow">The Clock is Ticking</span>
+        <h2 class="cta-title">Take<br><span class="cta-red">Your Chance.</span></h2>
+        <p class="cta-subtitle">
+            Join thousands of creators redefining what it means to be seen on TikTok. Claim your space before someone else does.
+        </p>
+        <div class="cta-buttons">
+            <a href="#" class="btn-primary" style="font-size: 1.1rem; padding: 1.2rem 3rem;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                Sign Up as a Creator
+            </a>
+            <a href="#" class="btn-ghost" style="font-size: 1.1rem;">Explore Trends &rarr;</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <a href="#" class="footer-logo">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="24" height="24">
+            <path d="M34.4 7.2C33.1 5.7 32.3 3.7 32.3 1.6H26.1V32.1C25.8 33.9 24.2 35.3 22.3 35.3C20.2 35.3 18.5 33.6 18.5 31.5C18.5 29.4 20.2 27.7 22.3 27.7C22.7 27.7 23.1 27.8 23.5 27.9V21.6C23.1 21.5 22.7 21.5 22.3 21.5C16.8 21.5 12.3 26 12.3 31.5C12.3 37 16.8 41.5 22.3 41.5C27.8 41.5 32.3 37 32.3 31.5V16.6C34.6 18.3 37.4 19.2 40.3 19.2V13C37.5 13 35.2 11.3 34.4 7.2Z" fill="var(--white)"/>
+        </svg>
+        <span>TikTok</span>
+    </a>
+    <span class="footer-copy">&copy; 2025 TikTok. All rights reserved. Campaign mockup.</span>
+    <ul class="footer-links">
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Creator Hub</a></li>
+    </ul>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
